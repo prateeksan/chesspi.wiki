@@ -1,1 +1,1 @@
-Welcome to the chesspi wiki!
+Welcome to the chesspi wiki! More docs coming soon.
